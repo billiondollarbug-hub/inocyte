@@ -1,0 +1,15 @@
+{
+  "name": "inocyte",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Inocyte website (React frontend + Django API)",
+  "scripts": {
+    "install:frontend": "npm --prefix frontend ci",
+    "build": "npm --prefix frontend ci && npm --prefix frontend run build",
+    "dev": "npm --prefix frontend run dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4"
+  }
+}
