@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: inocyte-frontend
+    runtime: node
+    buildCommand: cd frontend && npm install && npm run build
+    startCommand: cd frontend && npm run start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: RESEND_API_KEY
+        sync: false
+      - key: SALES_EMAIL
+        sync: false
