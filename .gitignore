@@ -26,3 +26,6 @@ Thumbs.db
 
 # Wrangler
 .wrangler/
+
+# OpenNext (Cloudflare build output)
+.open-next/
